@@ -1,1 +1,12 @@
+# Kit directory (downloaded make.fun kit, not part of the entry)
 btc-race-4h-20261201-1000-kit/
+# Python bytecode and caches
+__pycache__/
+*.pyc
+# Virtual environment
+.venv/
+# Logs and temp files
+*.log
+/tmp/
+# macOS metadata
+.DS_Store
